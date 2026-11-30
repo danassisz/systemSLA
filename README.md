@@ -27,7 +27,7 @@ This API models that real-world problem: every ticket has a priority, every prio
 - [x] Priority levels that define the SLA deadline
 - [x] Controlled status workflow (invalid transitions are rejected)
 - [x] Standardized error responses with field-level validation messages
-- [ ] Overdue ticket detection
+- [x] Overdue ticket detection
 - [ ] Comments and change history
 
 ### Planned for future versions
