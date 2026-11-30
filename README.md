@@ -213,7 +213,7 @@ src/main/java/com/ticket/systemSLA
 
 ## Roadmap
 
-- [ ] Overdue ticket endpoint and scheduled SLA check
+- [x] Overdue ticket endpoint and scheduled SLA check
 - [ ] Comments and change history
 - [ ] Pagination and filters (status, priority, assignee, period)
 - [ ] Unit and integration tests (JUnit 5, Mockito)
