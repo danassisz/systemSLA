@@ -12,12 +12,14 @@ public record TicketResponse (
         String solicitante,
         LocalDateTime criadoEm,
         LocalDateTime prazoSla,
-        LocalDateTime resolvidoEm
+        LocalDateTime resolvidoEm,
+        boolean atrasado
 
 ) {
     public static TicketResponse from(Ticket t) {
         return new TicketResponse(t.getId(), t.getTitulo(), t.getDescricao(),
                 t.getStatus(), t.getPrioridade(), t.getSolicitante(),
-                t.getCriadoEm(), t.getPrazoSla(), t.getResolvidoEm());
+                t.getCriadoEm(), t.getPrazoSla(), t.getResolvidoEm(),
+                t.estaAtrasado());
     }
 }

@@ -42,4 +42,9 @@ public class Ticket {
 
     private LocalDateTime resolvidoEm;
 
+    public boolean estaAtrasado() {
+        LocalDateTime referencia = (resolvidoEm != null) ? resolvidoEm : LocalDateTime.now();
+        return referencia.isAfter(prazoSla);
+    }
+
 }

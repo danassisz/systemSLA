@@ -16,6 +16,9 @@ public class TicketService {
 
     private final TicketRepository repository;
 
+    private static final List<StatusTicket> STATUS_PENDENTES =
+            List.of(StatusTicket.ABERTO, StatusTicket.EM_ANDAMENTO);
+
     public TicketService(TicketRepository repository) {
         this.repository = repository;
     }
@@ -60,5 +63,8 @@ public class TicketService {
             ticket.setResolvidoEm(null); // chamado reaberto
         }
         return repository.save(ticket);
+    }
+    public List<Ticket> listarAtrasados() {
+        return repository.findByStatusInAndPrazoSlaBefore(STATUS_PENDENTES, LocalDateTime.now());
     }
 }

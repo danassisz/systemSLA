@@ -44,4 +44,8 @@ public class TicketController {
                                           @Valid @RequestBody AtualizarStatusRequest request) {
         return TicketResponse.from(service.atualizarStatus(id, request.status()));
     }
+    @GetMapping("/atrasados")
+    public List<TicketResponse> listarAtrasados() {
+        return service.listarAtrasados().stream().map(TicketResponse::from).toList();
+    }
 }
