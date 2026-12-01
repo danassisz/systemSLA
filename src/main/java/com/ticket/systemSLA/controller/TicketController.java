@@ -48,4 +48,8 @@ public class TicketController {
     public List<TicketResponse> listarAtrasados() {
         return service.listarAtrasados().stream().map(TicketResponse::from).toList();
     }
+    @GetMapping("/{id}/historico")
+    public List<HistoricoResponse> historico(@PathVariable Long id) {
+        return service.listarHistorico(id).stream().map(HistoricoResponse::from).toList();
+    }
 }
