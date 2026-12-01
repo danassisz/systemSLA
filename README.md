@@ -27,7 +27,7 @@ This API models that real-world problem: every ticket has a priority, every prio
 - [x] Priority levels that define the SLA deadline
 - [x] Controlled status workflow (invalid transitions are rejected)
 - [x] Standardized error responses with field-level validation messages
-- [ ] Overdue ticket detection
+- [x] Overdue ticket detection
 - [ ] Comments and change history
 
 ### Planned for future versions
@@ -213,7 +213,7 @@ src/main/java/com/ticket/systemSLA
 
 ## Roadmap
 
-- [ ] Overdue ticket endpoint and scheduled SLA check
+- [x] Overdue ticket endpoint and scheduled SLA check
 - [ ] Comments and change history
 - [ ] Pagination and filters (status, priority, assignee, period)
 - [ ] Unit and integration tests (JUnit 5, Mockito)
