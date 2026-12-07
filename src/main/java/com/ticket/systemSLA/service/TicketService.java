@@ -56,6 +56,7 @@ public class TicketService {
         return repository.findAll();
     }
 
+    @Transactional
     public Ticket atualizarStatus(Long id, StatusTicket novoStatus) {
         Ticket ticket = buscarPorId(id);
         StatusTicket anterior = ticket.getStatus();
